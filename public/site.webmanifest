@@ -1,0 +1,15 @@
+{
+  "name": "봄빛 픽업",
+  "short_name": "봄빛 픽업",
+  "description": "오늘 구운 빵을 예약하고 정한 시간에 찾아가세요.",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ]
+}
